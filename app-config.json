@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "1.6.0",
+  "latestVersionCode": 8,
+  "latestVersionName": "1.7.0",
   "downloadUrl": "https://github.com/dipanshugandhi/Veilance/releases/latest/download/app-playSafe-release.apk",
-  "releaseNotes": "Real camera & mic detection now works even with Usage access off, plus cleaner Privacy Dashboard handling.",
+  "releaseNotes": "Home score now reflects real app trust & permissions, adds one-tap Apps to review cards, instant refresh on return, and calm 2-3/day check-in notifications.",
   "forceUpdate": false,
   "announcement": "",
   "aiWeightsOverride": {},
-  "updatedAt": 1766340000000
+  "updatedAt": 1798561500000
 }
