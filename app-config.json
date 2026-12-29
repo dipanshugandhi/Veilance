@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "1.4.0",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.5.0",
   "downloadUrl": "https://github.com/dipanshugandhi/Veilance/releases/latest/download/app-playSafe-release.apk",
-  "releaseNotes": "Fixed repeated alerts after revoking permissions, limited notifications, smoother navigation, mandatory first-run setup, and friendlier tone.",
+  "releaseNotes": "Made Usage access optional so sideloaded users are never blocked, with an in-app unlock guide.",
   "forceUpdate": false,
   "announcement": "",
   "aiWeightsOverride": {},
